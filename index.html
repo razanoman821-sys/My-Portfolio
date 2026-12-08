@@ -1,0 +1,553 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Muhammad Noman is an AI Developer, Front-end Developer and Agentic AI Developer based in Karachi, Pakistan. Explore projects, skills and experience.">
+  <meta name="theme-color" content="#0a0a14">
+  <title>Muhammad Noman | AI &amp; Front-end Developer</title>
+
+  <!-- Favicon placeholder (replace assets/favicon.svg with your own logo if you like) -->
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+
+  <!-- Google Fonts: Inter for body copy, Space Grotesk for headings -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <!-- Accessibility: skip straight to the main content -->
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <!-- ============================================================
+       PRELOADER — removed by script.js once the page has loaded
+       ============================================================ -->
+  <div id="preloader" class="preloader" role="status" aria-live="polite" aria-label="Loading portfolio">
+    <div class="preloader__inner">
+      <div class="preloader__logo">MN</div>
+      <div class="preloader__name">Muhammad Noman</div>
+      <div class="preloader__bar"><span></span></div>
+    </div>
+  </div>
+
+  <!-- ============================================================
+       HEADER / STICKY NAVIGATION
+       ============================================================ -->
+  <header class="site-header" id="siteHeader">
+    <nav class="nav container" aria-label="Main navigation">
+      <a class="brand" href="#home" aria-label="Muhammad Noman — back to top">
+        <span class="brand__mark">MN</span>
+        <span class="brand__name">Muhammad <strong>Noman</strong></span>
+      </a>
+
+      <!-- Mobile hamburger button -->
+      <button class="nav-toggle" id="navToggle" type="button"
+              aria-label="Open navigation menu" aria-expanded="false" aria-controls="navMenu">
+        <span></span><span></span><span></span>
+      </button>
+
+      <ul class="nav-menu" id="navMenu">
+        <li><a class="nav-link is-active" href="#home">Home</a></li>
+        <li><a class="nav-link" href="#about">About</a></li>
+        <li><a class="nav-link" href="#skills">Skills</a></li>
+        <li><a class="nav-link" href="#experience">Experience</a></li>
+        <li><a class="nav-link" href="#projects">Projects</a></li>
+        <li><a class="nav-link" href="#contact">Contact</a></li>
+      </ul>
+
+      <!-- Light / dark theme toggle (icon swaps via CSS) -->
+      <button class="theme-toggle" id="themeToggle" type="button"
+              aria-label="Switch to light theme" title="Switch theme">
+        <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+             stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <circle cx="12" cy="12" r="4"></circle>
+          <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"></path>
+        </svg>
+        <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+             stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+        </svg>
+      </button>
+    </nav>
+  </header>
+
+  <main id="main">
+    <!-- ==========================================================
+         1. HERO
+         ========================================================== -->
+    <section class="hero section" id="home" aria-labelledby="hero-title">
+      <!-- Decorative animated background shapes -->
+      <div class="hero-bg" aria-hidden="true">
+        <span class="blob blob--one"></span>
+        <span class="blob blob--two"></span>
+        <span class="grid-overlay"></span>
+      </div>
+
+      <div class="container hero__grid">
+        <div class="hero__content">
+          <p class="hero__greeting reveal">Hello, I'm</p>
+          <h1 class="hero__title reveal" id="hero-title" data-delay="1">
+            Muhammad <span class="accent-text">Noman</span>
+          </h1>
+
+          <p class="hero__role reveal" data-delay="2">
+            I'm a <span class="typed-text" id="typedText">AI Developer</span><span class="typing-cursor" aria-hidden="true"></span>
+          </p>
+
+          <p class="hero__description reveal" data-delay="3">
+            I build modern, responsive websites and intelligent AI-powered &amp; agentic AI
+            applications — turning ideas into fast, useful digital experiences.
+          </p>
+
+          <div class="hero__actions reveal" data-delay="4">
+            <a class="btn btn--primary" href="#projects">
+              View Projects
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                   stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M5 12h14M13 6l6 6-6 6"></path>
+              </svg>
+            </a>
+            <a class="btn btn--ghost" href="#contact">
+              Contact Me
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                   stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M4 4h16v16H4z"></path><path d="M4 6l8 6 8-6"></path>
+              </svg>
+            </a>
+          </div>
+
+          <!-- Social links -->
+          <div class="socials reveal" data-delay="5" aria-label="Social links">
+            <a class="social-link" href="https://github.com/your-username" target="_blank" rel="noopener noreferrer" aria-label="GitHub profile">
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .3a12 12 0 0 0-3.8 23.4c.6.1.8-.3.8-.6v-2.2c-3.3.7-4-1.6-4-1.6-.6-1.4-1.4-1.8-1.4-1.8-1.1-.7.1-.7.1-.7 1.2.1 1.8 1.2 1.8 1.2 1.1 1.8 2.8 1.3 3.5 1 .1-.8.4-1.3.8-1.6-2.7-.3-5.5-1.3-5.5-5.9 0-1.3.5-2.4 1.2-3.2-.1-.3-.5-1.5.1-3.2 0 0 1-.3 3.3 1.2a11.5 11.5 0 0 1 6 0C17.3 4.9 18.3 5.2 18.3 5.2c.6 1.7.2 2.9.1 3.2.8.8 1.2 1.9 1.2 3.2 0 4.6-2.8 5.6-5.5 5.9.4.4.8 1.1.8 2.2v3.3c0 .3.2.7.8.6A12 12 0 0 0 12 .3z"/></svg>
+            </a>
+            <a class="social-link" href="https://www.linkedin.com/in/your-username" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn profile">
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.4 20.5h-3.5V15c0-1.3 0-3-1.9-3s-2.1 1.4-2.1 2.9v5.6H9.3V9h3.4v1.6h.1a3.7 3.7 0 0 1 3.3-1.9c3.6 0 4.3 2.4 4.3 5.5v6.3zM5.3 7.4a2.1 2.1 0 1 1 0-4.1 2.1 2.1 0 0 1 0 4.1zm1.8 13.1H3.6V9h3.5v11.5zM22.2 0H1.8C.8 0 0 .8 0 1.7v20.6C0 23.2.8 24 1.8 24h20.4c1 0 1.8-.8 1.8-1.7V1.7C24 .8 23.2 0 22.2 0z"/></svg>
+            </a>
+            <a class="social-link" href="https://wa.me/923112100264" target="_blank" rel="noopener noreferrer" aria-label="Chat on WhatsApp">
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15L2 22l5.2-1.4A10 10 0 1 0 12 2zm5.8 14.2c-.2.7-1.4 1.3-2 1.4-.5 0-1 .2-3.4-.7a11.9 11.9 0 0 1-4.8-4.3c-.4-.5-1.2-1.5-1.2-2.9s.7-2.1 1-2.3c.3-.3.6-.4.8-.4h.5c.2 0 .4 0 .7.5.2.6.8 2 .9 2.1.1.2.1.3 0 .5l-.4.5c-.2.1-.3.3-.1.6.2.3.7 1.2 1.6 2 1.1 1 2 1.3 2.3 1.4.3.2.5.1.6-.1.2-.2.7-.9.9-1.1.2-.3.4-.2.7-.1l2 .9c.3.2.5.2.6.3.1.2.1.8-.2 1.5z"/></svg>
+            </a>
+            <a class="social-link" href="mailto:hello@example.com" aria-label="Send an email">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                   stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <rect x="3" y="5" width="18" height="14" rx="2"></rect><path d="M3 7l9 6 9-6"></path>
+              </svg>
+            </a>
+          </div>
+        </div>
+
+        <!-- Profile picture with glowing gradient ring -->
+        <div class="hero__visual reveal" data-delay="2">
+          <div class="avatar-glow" aria-hidden="true"></div>
+          <div class="avatar-frame">
+            <!-- Replace this file with your own portrait (see README / final notes) -->
+            <img src="assets/profile.jpg" alt="Portrait of Muhammad Noman" width="440" height="440" fetchpriority="high">
+          </div>
+          <div class="hero__status" aria-label="Available for new opportunities">
+            <span class="status-dot" aria-hidden="true"></span>
+            Available for work
+          </div>
+        </div>
+      </div>
+
+      <a class="scroll-hint" href="#about" aria-label="Scroll down to about section">
+        <span></span>
+      </a>
+    </section>
+
+    <!-- ==========================================================
+         2. ABOUT
+         ========================================================== -->
+    <section class="section about" id="about" aria-labelledby="about-title">
+      <div class="container">
+        <div class="section-heading reveal">
+          <span class="eyebrow">01 / About me</span>
+          <h2 id="about-title">Building things that <span class="accent-text">matter</span></h2>
+          <p class="section-subtitle">A little about who I am and what I love working on.</p>
+        </div>
+
+        <div class="about__grid">
+          <div class="about__text reveal">
+            <p>
+              I'm <strong>Muhammad Noman</strong>, an AI Developer, Front-end Developer and
+              Agentic AI Developer based in <strong>Karachi, Pakistan</strong>. I enjoy building
+              modern websites that feel fast and effortless, and AI-powered applications that
+              solve real problems.
+            </p>
+            <p>
+              My focus right now is <strong>Agentic AI</strong> — designing systems where language
+              models can reason, use tools and complete multi-step tasks. I'm currently studying
+              Agentic AI in <strong>Batch #6</strong> using Python, while sharpening my front-end
+              craft with clean, accessible, responsive interfaces.
+            </p>
+            <div class="about__chips" aria-label="Highlights">
+              <span class="chip">Front-end Engineering</span>
+              <span class="chip">AI &amp; Agentic AI</span>
+              <span class="chip">Python</span>
+              <span class="chip">Karachi, Pakistan</span>
+            </div>
+          </div>
+
+          <div class="about__cards reveal" data-delay="1">
+            <div class="info-card">
+              <span class="info-card__icon" aria-hidden="true">⌘</span>
+              <div>
+                <h3>Currently learning</h3>
+                <p>Agentic AI — Batch #6 (Python)</p>
+              </div>
+            </div>
+            <div class="info-card">
+              <span class="info-card__icon" aria-hidden="true">✦</span>
+              <div>
+                <h3>What I do</h3>
+                <p>Websites, AI apps &amp; intelligent automation</p>
+              </div>
+            </div>
+            <div class="info-card">
+              <span class="info-card__icon" aria-hidden="true">◎</span>
+              <div>
+                <h3>Based in</h3>
+                <p>Karachi, Pakistan — open to remote work</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==========================================================
+         3. SKILLS
+         ========================================================== -->
+    <section class="section skills" id="skills" aria-labelledby="skills-title">
+      <div class="container">
+        <div class="section-heading reveal">
+          <span class="eyebrow">02 / What I know</span>
+          <h2 id="skills-title">Skills &amp; <span class="accent-text">tools</span></h2>
+          <p class="section-subtitle">The technologies I work with every day, and the ones I'm growing into.</p>
+        </div>
+
+        <div class="skills__grid">
+          <!-- Each bar is a progressbar; script.js fills it when the section scrolls into view -->
+          <article class="skill-card reveal">
+            <div class="skill-card__top">
+              <span class="skill-icon skill-icon--html" aria-hidden="true">&lt;/&gt;</span>
+              <h3>HTML</h3>
+              <span class="skill-level">Advanced</span>
+            </div>
+            <div class="skill-track" role="progressbar" aria-label="HTML proficiency" aria-valuemin="0" aria-valuemax="100" aria-valuenow="90">
+              <span class="skill-fill" data-level="90"></span>
+            </div>
+          </article>
+
+          <article class="skill-card reveal" data-delay="1">
+            <div class="skill-card__top">
+              <span class="skill-icon skill-icon--css" aria-hidden="true">#</span>
+              <h3>CSS</h3>
+              <span class="skill-level">Advanced</span>
+            </div>
+            <div class="skill-track" role="progressbar" aria-label="CSS proficiency" aria-valuemin="0" aria-valuemax="100" aria-valuenow="88">
+              <span class="skill-fill" data-level="88"></span>
+            </div>
+          </article>
+
+          <article class="skill-card reveal" data-delay="2">
+            <div class="skill-card__top">
+              <span class="skill-icon skill-icon--js" aria-hidden="true">JS</span>
+              <h3>JavaScript</h3>
+              <span class="skill-level">Intermediate</span>
+            </div>
+            <div class="skill-track" role="progressbar" aria-label="JavaScript proficiency" aria-valuemin="0" aria-valuemax="100" aria-valuenow="70">
+              <span class="skill-fill" data-level="70"></span>
+            </div>
+          </article>
+
+          <article class="skill-card reveal">
+            <div class="skill-card__top">
+              <span class="skill-icon skill-icon--py" aria-hidden="true">Py</span>
+              <h3>Python</h3>
+              <span class="skill-level">Intermediate</span>
+            </div>
+            <div class="skill-track" role="progressbar" aria-label="Python proficiency" aria-valuemin="0" aria-valuemax="100" aria-valuenow="65">
+              <span class="skill-fill" data-level="65"></span>
+            </div>
+          </article>
+
+          <article class="skill-card reveal" data-delay="1">
+            <div class="skill-card__top">
+              <span class="skill-icon skill-icon--ai" aria-hidden="true">✦</span>
+              <h3>Agentic AI / LLM tool calling</h3>
+              <span class="skill-level">Learning</span>
+            </div>
+            <div class="skill-track" role="progressbar" aria-label="Agentic AI proficiency" aria-valuemin="0" aria-valuemax="100" aria-valuenow="45">
+              <span class="skill-fill" data-level="45"></span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==========================================================
+         4. EXPERIENCE
+         ========================================================== -->
+    <section class="section experience" id="experience" aria-labelledby="experience-title">
+      <div class="container">
+        <div class="section-heading reveal">
+          <span class="eyebrow">03 / My journey</span>
+          <h2 id="experience-title">Experience &amp; <span class="accent-text">timeline</span></h2>
+          <p class="section-subtitle">Roles where I've built discipline, coordination and digital confidence.</p>
+        </div>
+
+        <div class="timeline">
+          <article class="timeline__item reveal">
+            <div class="timeline__marker" aria-hidden="true"></div>
+            <div class="timeline__card">
+              <div class="timeline__meta">
+                <span class="timeline__date">Present</span>
+                <span class="timeline__type">Full-time</span>
+              </div>
+              <h3>Admin Officer</h3>
+              <p class="timeline__org">Alpha Education Network — Alpha Girls School High Campus (O Level)</p>
+              <ul>
+                <li>Manage day-to-day campus administration, record keeping and scheduling.</li>
+                <li>Coordinate between staff, students and parents to keep communication clear and timely.</li>
+                <li>Maintain accurate digital documents, reports and spreadsheets using modern office tools.</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="timeline__item reveal" data-delay="1">
+            <div class="timeline__marker" aria-hidden="true"></div>
+            <div class="timeline__card">
+              <div class="timeline__meta">
+                <span class="timeline__date">2023 — 2025</span>
+                <span class="timeline__type">1.5 years</span>
+              </div>
+              <h3>Admin Officer</h3>
+              <p class="timeline__org">Beaconhouse</p>
+              <ul>
+                <li>Supported office operations including attendance, filing and document management.</li>
+                <li>Coordinated staff schedules, meetings and student records with accuracy and confidentiality.</li>
+                <li>Streamlined routine reporting with digital tools to improve turnaround time.</li>
+              </ul>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==========================================================
+         5. PROJECTS
+         ========================================================== -->
+    <section class="section projects" id="projects" aria-labelledby="projects-title">
+      <div class="container">
+        <div class="section-heading reveal">
+          <span class="eyebrow">04 / Selected work</span>
+          <h2 id="projects-title">Featured <span class="accent-text">projects</span></h2>
+          <p class="section-subtitle">A few placeholder projects — swap in your own work anytime.</p>
+        </div>
+
+        <div class="projects__grid">
+          <!-- Project 1 -->
+          <article class="project-card reveal">
+            <div class="project-card__image">
+              <img src="assets/project-1.svg" alt="Abstract preview of the AI Chat Assistant project" width="640" height="380" loading="lazy">
+              <span class="project-card__badge">AI / Python</span>
+            </div>
+            <div class="project-card__body">
+              <h3>AI Chat Assistant</h3>
+              <p>A conversational assistant with tool calling and memory, designed to automate everyday support tasks.</p>
+              <div class="tags" aria-label="Technologies used">
+                <span>Python</span><span>LLMs</span><span>Tool Calling</span><span>FastAPI</span>
+              </div>
+              <div class="project-card__actions">
+                <a class="btn btn--small btn--primary" href="https://example.com" target="_blank" rel="noopener noreferrer" aria-label="View AI Chat Assistant live (placeholder link)">Live</a>
+                <a class="btn btn--small btn--ghost" href="https://github.com/your-username" target="_blank" rel="noopener noreferrer" aria-label="View AI Chat Assistant code (placeholder link)">Code</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 2 -->
+          <article class="project-card reveal" data-delay="1">
+            <div class="project-card__image">
+              <img src="assets/project-2.svg" alt="Abstract preview of the Modern Portfolio Website project" width="640" height="380" loading="lazy">
+              <span class="project-card__badge">Front-end</span>
+            </div>
+            <div class="project-card__body">
+              <h3>Modern Portfolio Website</h3>
+              <p>A responsive, accessible portfolio with light/dark themes, smooth scrolling and subtle micro-interactions.</p>
+              <div class="tags" aria-label="Technologies used">
+                <span>HTML</span><span>CSS</span><span>JavaScript</span>
+              </div>
+              <div class="project-card__actions">
+                <a class="btn btn--small btn--primary" href="https://example.com" target="_blank" rel="noopener noreferrer" aria-label="View Modern Portfolio Website live (placeholder link)">Live</a>
+                <a class="btn btn--small btn--ghost" href="https://github.com/your-username" target="_blank" rel="noopener noreferrer" aria-label="View Modern Portfolio Website code (placeholder link)">Code</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 3 -->
+          <article class="project-card reveal" data-delay="2">
+            <div class="project-card__image">
+              <img src="assets/project-3.svg" alt="Abstract preview of the Task Automation Dashboard project" width="640" height="380" loading="lazy">
+              <span class="project-card__badge">Automation</span>
+            </div>
+            <div class="project-card__body">
+              <h3>Task Automation Dashboard</h3>
+              <p>A lightweight dashboard that automates repetitive workflows and visualises the results in a clean UI.</p>
+              <div class="tags" aria-label="Technologies used">
+                <span>Python</span><span>JavaScript</span><span>Automation</span>
+              </div>
+              <div class="project-card__actions">
+                <a class="btn btn--small btn--primary" href="https://example.com" target="_blank" rel="noopener noreferrer" aria-label="View Task Automation Dashboard live (placeholder link)">Live</a>
+                <a class="btn btn--small btn--ghost" href="https://github.com/your-username" target="_blank" rel="noopener noreferrer" aria-label="View Task Automation Dashboard code (placeholder link)">Code</a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==========================================================
+         6. CONTACT
+         ========================================================== -->
+    <section class="section contact" id="contact" aria-labelledby="contact-title">
+      <div class="container">
+        <div class="section-heading reveal">
+          <span class="eyebrow">05 / Say hello</span>
+          <h2 id="contact-title">Let's <span class="accent-text">connect</span></h2>
+          <p class="section-subtitle">Have a project, an idea or just want to talk? Drop me a message.</p>
+        </div>
+
+        <div class="contact__grid">
+          <!-- Contact details -->
+          <div class="contact__info reveal">
+            <h3>Get in touch</h3>
+            <p>I'm always happy to discuss new projects, collaborations or learning opportunities.</p>
+
+            <div class="contact__list">
+              <div class="contact__item">
+                <span class="contact__icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"></rect><path d="M3 7l9 6 9-6"></path></svg>
+                </span>
+                <div>
+                  <span class="contact__label">Email</span>
+                  <a href="mailto:hello@example.com">hello@example.com</a>
+                </div>
+              </div>
+
+              <div class="contact__item">
+                <span class="contact__icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 6-8 12-8 12S4 16 4 10a8 8 0 1 1 16 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
+                </span>
+                <div>
+                  <span class="contact__label">Location</span>
+                  <span>Karachi, Pakistan</span>
+                </div>
+              </div>
+            </div>
+
+            <!-- Prominent WhatsApp button -->
+            <a class="btn btn--whatsapp" href="https://wa.me/923112100264" target="_blank" rel="noopener noreferrer">
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15L2 22l5.2-1.4A10 10 0 1 0 12 2zm5.8 14.2c-.2.7-1.4 1.3-2 1.4-.5 0-1 .2-3.4-.7a11.9 11.9 0 0 1-4.8-4.3c-.4-.5-1.2-1.5-1.2-2.9s.7-2.1 1-2.3c.3-.3.6-.4.8-.4h.5c.2 0 .4 0 .7.5.2.6.8 2 .9 2.1.1.2.1.3 0 .5l-.4.5c-.2.1-.3.3-.1.6.2.3.7 1.2 1.6 2 1.1 1 2 1.3 2.3 1.4.3.2.5.1.6-.1.2-.2.7-.9.9-1.1.2-.3.4-.2.7-.1l2 .9c.3.2.5.2.6.3.1.2.1.8-.2 1.5z"/></svg>
+              Chat on WhatsApp
+              <svg class="btn__arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17L17 7M7 7h10v10"></path></svg>
+            </a>
+            <p class="contact__note">Opens WhatsApp in a new tab.</p>
+          </div>
+
+          <!-- Contact form (client-side validation only) -->
+          <form class="contact-form reveal" id="contactForm" data-delay="1" novalidate>
+            <div class="form-row">
+              <div class="form-group">
+                <label for="name">Your name</label>
+                <input type="text" id="name" name="name" placeholder="Muhammad Noman" autocomplete="name" required aria-describedby="nameError">
+                <span class="form-error" id="nameError" aria-live="polite"></span>
+              </div>
+              <div class="form-group">
+                <label for="email">Your email</label>
+                <input type="email" id="email" name="email" placeholder="you@example.com" autocomplete="email" required aria-describedby="emailError">
+                <span class="form-error" id="emailError" aria-live="polite"></span>
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label for="message">Your message</label>
+              <textarea id="message" name="message" rows="6" placeholder="Tell me about your project..." required aria-describedby="messageError"></textarea>
+              <span class="form-error" id="messageError" aria-live="polite"></span>
+            </div>
+
+            <button class="btn btn--primary btn--block" type="submit">
+              Send Message
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 2L11 13M22 2l-7 20-4-9-9-4 20-7z"></path></svg>
+            </button>
+            <p class="form-status" id="formStatus" role="status" aria-live="polite"></p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ============================================================
+       7. FOOTER
+       ============================================================ -->
+  <footer class="site-footer">
+    <div class="container footer__grid">
+      <div class="footer__brand">
+        <a class="brand" href="#home" aria-label="Muhammad Noman — back to top">
+          <span class="brand__mark">MN</span>
+          <span class="brand__name">Muhammad <strong>Noman</strong></span>
+        </a>
+        <p>AI Developer · Front-end Developer · Agentic AI Developer<br>Karachi, Pakistan</p>
+      </div>
+
+      <div class="footer__links">
+        <h3>Quick links</h3>
+        <ul>
+          <li><a href="#home">Home</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#skills">Skills</a></li>
+          <li><a href="#experience">Experience</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </div>
+
+      <div class="footer__social">
+        <h3>Follow me</h3>
+        <div class="socials">
+          <a class="social-link" href="https://github.com/your-username" target="_blank" rel="noopener noreferrer" aria-label="GitHub profile">
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .3a12 12 0 0 0-3.8 23.4c.6.1.8-.3.8-.6v-2.2c-3.3.7-4-1.6-4-1.6-.6-1.4-1.4-1.8-1.4-1.8-1.1-.7.1-.7.1-.7 1.2.1 1.8 1.2 1.8 1.2 1.1 1.8 2.8 1.3 3.5 1 .1-.8.4-1.3.8-1.6-2.7-.3-5.5-1.3-5.5-5.9 0-1.3.5-2.4 1.2-3.2-.1-.3-.5-1.5.1-3.2 0 0 1-.3 3.3 1.2a11.5 11.5 0 0 1 6 0C17.3 4.9 18.3 5.2 18.3 5.2c.6 1.7.2 2.9.1 3.2.8.8 1.2 1.9 1.2 3.2 0 4.6-2.8 5.6-5.5 5.9.4.4.8 1.1.8 2.2v3.3c0 .3.2.7.8.6A12 12 0 0 0 12 .3z"/></svg>
+          </a>
+          <a class="social-link" href="https://www.linkedin.com/in/your-username" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn profile">
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.4 20.5h-3.5V15c0-1.3 0-3-1.9-3s-2.1 1.4-2.1 2.9v5.6H9.3V9h3.4v1.6h.1a3.7 3.7 0 0 1 3.3-1.9c3.6 0 4.3 2.4 4.3 5.5v6.3zM5.3 7.4a2.1 2.1 0 1 1 0-4.1 2.1 2.1 0 0 1 0 4.1zm1.8 13.1H3.6V9h3.5v11.5zM22.2 0H1.8C.8 0 0 .8 0 1.7v20.6C0 23.2.8 24 1.8 24h20.4c1 0 1.8-.8 1.8-1.7V1.7C24 .8 23.2 0 22.2 0z"/></svg>
+          </a>
+          <a class="social-link" href="https://wa.me/923112100264" target="_blank" rel="noopener noreferrer" aria-label="Chat on WhatsApp">
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15L2 22l5.2-1.4A10 10 0 1 0 12 2zm5.8 14.2c-.2.7-1.4 1.3-2 1.4-.5 0-1 .2-3.4-.7a11.9 11.9 0 0 1-4.8-4.3c-.4-.5-1.2-1.5-1.2-2.9s.7-2.1 1-2.3c.3-.3.6-.4.8-.4h.5c.2 0 .4 0 .7.5.2.6.8 2 .9 2.1.1.2.1.3 0 .5l-.4.5c-.2.1-.3.3-.1.6.2.3.7 1.2 1.6 2 1.1 1 2 1.3 2.3 1.4.3.2.5.1.6-.1.2-.2.7-.9.9-1.1.2-.3.4-.2.7-.1l2 .9c.3.2.5.2.6.3.1.2.1.8-.2 1.5z"/></svg>
+          </a>
+          <a class="social-link" href="mailto:hello@example.com" aria-label="Send an email">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"></rect><path d="M3 7l9 6 9-6"></path></svg>
+          </a>
+        </div>
+      </div>
+    </div>
+
+    <div class="container footer__bottom">
+      <p>© <span id="year">2026</span> Muhammad Noman. All rights reserved.</p>
+      <p>Built with HTML, CSS &amp; JavaScript.</p>
+    </div>
+  </footer>
+
+  <!-- Floating back-to-top button -->
+  <a class="back-to-top" id="backToTop" href="#home" aria-label="Back to top">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+         stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+      <path d="M12 19V5M5 12l7-7 7 7"></path>
+    </svg>
+  </a>
+
+  <script src="script.js"></script>
+</body>
+</html>
