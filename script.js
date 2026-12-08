@@ -31,7 +31,7 @@
       if (hidden) return;
       hidden = true;
       // Small delay so the animation is visible instead of flashing.
-      window.setTimeout(function () { document.body.classList.add('is-loaded'); }, 250);
+      window.setTimeout(function () { document.body.classList.add('is-loaded'); }, 400);
     }
     if (document.readyState === 'complete') {
       hide();
@@ -39,7 +39,7 @@
       window.addEventListener('load', hide);
     }
     // Safety net: never let the preloader trap the page.
-    window.setTimeout(hide, 2500);
+    window.setTimeout(hide, 3000);
   }
 
   /* ---------- 02. Theme toggle (dark by default) ---------- */
@@ -139,24 +139,24 @@
         target.textContent = role.slice(0, charIndex);
         if (charIndex === role.length) {
           deleting = true;
-          window.setTimeout(tick, 1900); // pause on the completed word
+          window.setTimeout(tick, 2500); // pause on the completed word
           return;
         }
-        window.setTimeout(tick, 85);
+        window.setTimeout(tick, 120);
       } else {
         charIndex--;
         target.textContent = role.slice(0, charIndex);
         if (charIndex === 0) {
           deleting = false;
           roleIndex = (roleIndex + 1) % roles.length;
-          window.setTimeout(tick, 350);
+          window.setTimeout(tick, 500);
           return;
         }
-        window.setTimeout(tick, 45);
+        window.setTimeout(tick, 65);
       }
     }
     target.textContent = '';
-    window.setTimeout(tick, 600);
+    window.setTimeout(tick, 800);
   }
 
   /* ---------- 05. Scroll-reveal for content ---------- */
@@ -205,7 +205,7 @@
       entries.forEach(function (entry) {
         if (entry.isIntersecting) {
           // Tiny delay lets the section reveal begin first.
-          window.setTimeout(fill, 220);
+          window.setTimeout(fill, 350);
           observer.disconnect();
         }
       });

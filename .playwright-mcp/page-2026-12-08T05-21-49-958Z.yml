@@ -1,0 +1,309 @@
+- generic [active] [ref=e1]:
+  - link "Skip to content" [ref=e2] [cursor=pointer]:
+    - /url: "#main"
+  - banner [ref=e9]:
+    - navigation "Main navigation" [ref=e10]:
+      - link "Muhammad Noman — back to top" [ref=e11] [cursor=pointer]:
+        - /url: "#home"
+        - generic [ref=e12]: MN
+        - generic [ref=e13]:
+          - text: Muhammad
+          - strong [ref=e14]: Noman
+      - list [ref=e15]:
+        - listitem [ref=e16]:
+          - link "Home" [ref=e17] [cursor=pointer]:
+            - /url: "#home"
+        - listitem [ref=e18]:
+          - link "About" [ref=e19] [cursor=pointer]:
+            - /url: "#about"
+        - listitem [ref=e20]:
+          - link "Skills" [ref=e21] [cursor=pointer]:
+            - /url: "#skills"
+        - listitem [ref=e22]:
+          - link "Experience" [ref=e23] [cursor=pointer]:
+            - /url: "#experience"
+        - listitem [ref=e24]:
+          - link "Projects" [ref=e25] [cursor=pointer]:
+            - /url: "#projects"
+        - listitem [ref=e26]:
+          - link "Contact" [ref=e27] [cursor=pointer]:
+            - /url: "#contact"
+      - button "Switch to light theme" [ref=e28] [cursor=pointer]
+  - main [ref=e32]:
+    - region "Muhammad Noman" [ref=e33]:
+      - generic [ref=e34]:
+        - generic [ref=e35]:
+          - paragraph [ref=e36]: Hello, I'm
+          - heading "Muhammad Noman" [level=1] [ref=e37]
+          - paragraph [ref=e38]: I'm a Front-end Developer
+          - paragraph [ref=e40]: I build modern, responsive websites and intelligent AI-powered & agentic AI applications — turning ideas into fast, useful digital experiences.
+          - generic [ref=e41]:
+            - link "View Projects" [ref=e42] [cursor=pointer]:
+              - /url: "#projects"
+            - link "Contact Me" [ref=e45] [cursor=pointer]:
+              - /url: "#contact"
+          - generic "Social links" [ref=e49]:
+            - link "GitHub profile" [ref=e50] [cursor=pointer]:
+              - /url: https://github.com/your-username
+            - link "LinkedIn profile" [ref=e53] [cursor=pointer]:
+              - /url: https://www.linkedin.com/in/your-username
+            - link "Chat on WhatsApp" [ref=e56] [cursor=pointer]:
+              - /url: https://wa.me/923112100264
+            - link "Send an email" [ref=e59] [cursor=pointer]:
+              - /url: mailto:razanoman821@gmail.com
+        - generic [ref=e63]:
+          - img "Portrait of Muhammad Noman" [ref=e66]
+          - generic "Available for new opportunities" [ref=e67]: Available for work
+      - link "Scroll down to about section" [ref=e69] [cursor=pointer]:
+        - /url: "#about"
+    - region "Building things that matter" [ref=e71]:
+      - generic [ref=e72]:
+        - generic [ref=e73]:
+          - generic [ref=e74]: 01 / About me
+          - heading "Building things that matter" [level=2] [ref=e75]
+          - paragraph [ref=e76]: A little about who I am and what I love working on.
+        - generic [ref=e77]:
+          - generic [ref=e78]:
+            - paragraph [ref=e79]:
+              - text: I'm
+              - strong [ref=e80]: Muhammad Noman
+              - text: ", an AI Developer, Front-end Developer and Agentic AI Developer based in"
+              - strong [ref=e81]: Karachi, Pakistan
+              - text: . I enjoy building modern websites that feel fast and effortless, and AI-powered applications that solve real problems.
+            - paragraph [ref=e82]:
+              - text: My focus right now is
+              - strong [ref=e83]: Agentic AI
+              - text: — designing systems where language models can reason, use tools and complete multi-step tasks. I'm currently studying Agentic AI in
+              - strong [ref=e84]: "Batch #6"
+              - text: using Python, while sharpening my front-end craft with clean, accessible, responsive interfaces.
+            - generic "Highlights" [ref=e85]:
+              - generic [ref=e86]: Front-end Engineering
+              - generic [ref=e87]: AI & Agentic AI
+              - generic [ref=e88]: Python
+              - generic [ref=e89]: Karachi, Pakistan
+          - generic [ref=e90]:
+            - generic [ref=e91]:
+              - generic [aria-hidden] [ref=e92]: ⌘
+              - generic [ref=e93]:
+                - heading "Currently learning" [level=3] [ref=e94]
+                - paragraph [ref=e95]: "Agentic AI — Batch #6 (Python)"
+            - generic [ref=e96]:
+              - generic [aria-hidden] [ref=e97]: ✦
+              - generic [ref=e98]:
+                - heading "What I do" [level=3] [ref=e99]
+                - paragraph [ref=e100]: Websites, AI apps & intelligent automation
+            - generic [ref=e101]:
+              - generic [aria-hidden] [ref=e102]: ◎
+              - generic [ref=e103]:
+                - heading "Based in" [level=3] [ref=e104]
+                - paragraph [ref=e105]: Karachi, Pakistan — open to remote work
+    - region "Skills & tools" [ref=e106]:
+      - generic [ref=e107]:
+        - generic [ref=e108]:
+          - generic [ref=e109]: 02 / What I know
+          - heading "Skills & tools" [level=2] [ref=e110]
+          - paragraph [ref=e111]: The technologies I work with every day, and the ones I'm growing into.
+        - generic [ref=e112]:
+          - article [ref=e113]:
+            - generic [ref=e114]:
+              - generic [aria-hidden] [ref=e115]: </>
+              - heading "HTML" [level=3] [ref=e116]
+              - generic [ref=e117]: Advanced
+            - progressbar "HTML proficiency" [ref=e118]
+          - article [ref=e119]:
+            - generic [ref=e120]:
+              - generic [aria-hidden] [ref=e121]: "#"
+              - heading "CSS" [level=3] [ref=e122]
+              - generic [ref=e123]: Advanced
+            - progressbar "CSS proficiency" [ref=e124]
+          - article [ref=e125]:
+            - generic [ref=e126]:
+              - generic [aria-hidden] [ref=e127]: JS
+              - heading "JavaScript" [level=3] [ref=e128]
+              - generic [ref=e129]: Intermediate
+            - progressbar "JavaScript proficiency" [ref=e130]
+          - article [ref=e131]:
+            - generic [ref=e132]:
+              - generic [aria-hidden] [ref=e133]: Py
+              - heading "Python" [level=3] [ref=e134]
+              - generic [ref=e135]: Intermediate
+            - progressbar "Python proficiency" [ref=e136]
+          - article [ref=e137]:
+            - generic [ref=e138]:
+              - generic [aria-hidden] [ref=e139]: ✦
+              - heading "Agentic AI / LLM tool calling" [level=3] [ref=e140]
+              - generic [ref=e141]: Learning
+            - progressbar "Agentic AI proficiency" [ref=e142]
+    - region "Experience & timeline" [ref=e143]:
+      - generic [ref=e144]:
+        - generic [ref=e145]:
+          - generic [ref=e146]: 03 / My journey
+          - heading "Experience & timeline" [level=2] [ref=e147]
+          - paragraph [ref=e148]: Roles where I've built discipline, coordination and digital confidence.
+        - generic [ref=e149]:
+          - article [ref=e150]:
+            - generic [ref=e152]:
+              - generic [ref=e153]:
+                - generic [ref=e154]: Present
+                - generic [ref=e155]: Full-time
+              - heading "Admin Officer" [level=3] [ref=e156]
+              - paragraph [ref=e157]: Alpha Education Network — Alpha Girls School High Campus (O Level)
+              - list [ref=e158]:
+                - listitem [ref=e159]: Manage day-to-day campus administration, record keeping and scheduling.
+                - listitem [ref=e160]: Coordinate between staff, students and parents to keep communication clear and timely.
+                - listitem [ref=e161]: Maintain accurate digital documents, reports and spreadsheets using modern office tools.
+          - article [ref=e162]:
+            - generic [ref=e164]:
+              - generic [ref=e165]:
+                - generic [ref=e166]: 2023 — 2025
+                - generic [ref=e167]: 1.5 years
+              - heading "Admin Officer" [level=3] [ref=e168]
+              - paragraph [ref=e169]: Beaconhouse
+              - list [ref=e170]:
+                - listitem [ref=e171]: Supported office operations including attendance, filing and document management.
+                - listitem [ref=e172]: Coordinated staff schedules, meetings and student records with accuracy and confidentiality.
+                - listitem [ref=e173]: Streamlined routine reporting with digital tools to improve turnaround time.
+    - region "Featured projects" [ref=e174]:
+      - generic [ref=e175]:
+        - generic [ref=e176]:
+          - generic [ref=e177]: 04 / Selected work
+          - heading "Featured projects" [level=2] [ref=e178]
+          - paragraph [ref=e179]: A few placeholder projects — swap in your own work anytime.
+        - generic [ref=e180]:
+          - article [ref=e181]:
+            - generic [ref=e182]:
+              - img "Abstract preview of the AI Chat Assistant project" [ref=e183]
+              - generic [ref=e184]: AI / Python
+            - generic [ref=e185]:
+              - heading "AI Chat Assistant" [level=3] [ref=e186]
+              - paragraph [ref=e187]: A conversational assistant with tool calling and memory, designed to automate everyday support tasks.
+              - generic "Technologies used" [ref=e188]:
+                - generic [ref=e189]: Python
+                - generic [ref=e190]: LLMs
+                - generic [ref=e191]: Tool Calling
+                - generic [ref=e192]: FastAPI
+              - generic [ref=e193]:
+                - link "View AI Chat Assistant live (placeholder link)" [ref=e194] [cursor=pointer]:
+                  - /url: https://example.com
+                  - text: Live
+                - link "View AI Chat Assistant code (placeholder link)" [ref=e195] [cursor=pointer]:
+                  - /url: https://github.com/your-username
+                  - text: Code
+          - article [ref=e196]:
+            - generic [ref=e197]:
+              - img "Abstract preview of the Modern Portfolio Website project" [ref=e198]
+              - generic [ref=e199]: Front-end
+            - generic [ref=e200]:
+              - heading "Modern Portfolio Website" [level=3] [ref=e201]
+              - paragraph [ref=e202]: A responsive, accessible portfolio with light/dark themes, smooth scrolling and subtle micro-interactions.
+              - generic "Technologies used" [ref=e203]:
+                - generic [ref=e204]: HTML
+                - generic [ref=e205]: CSS
+                - generic [ref=e206]: JavaScript
+              - generic [ref=e207]:
+                - link "View Modern Portfolio Website live (placeholder link)" [ref=e208] [cursor=pointer]:
+                  - /url: https://example.com
+                  - text: Live
+                - link "View Modern Portfolio Website code (placeholder link)" [ref=e209] [cursor=pointer]:
+                  - /url: https://github.com/your-username
+                  - text: Code
+          - article [ref=e210]:
+            - generic [ref=e211]:
+              - img "Abstract preview of the Task Automation Dashboard project" [ref=e212]
+              - generic [ref=e213]: Automation
+            - generic [ref=e214]:
+              - heading "Task Automation Dashboard" [level=3] [ref=e215]
+              - paragraph [ref=e216]: A lightweight dashboard that automates repetitive workflows and visualises the results in a clean UI.
+              - generic "Technologies used" [ref=e217]:
+                - generic [ref=e218]: Python
+                - generic [ref=e219]: JavaScript
+                - generic [ref=e220]: Automation
+              - generic [ref=e221]:
+                - link "View Task Automation Dashboard live (placeholder link)" [ref=e222] [cursor=pointer]:
+                  - /url: https://example.com
+                  - text: Live
+                - link "View Task Automation Dashboard code (placeholder link)" [ref=e223] [cursor=pointer]:
+                  - /url: https://github.com/your-username
+                  - text: Code
+    - region "Let's connect" [ref=e224]:
+      - generic [ref=e225]:
+        - generic [ref=e226]:
+          - generic [ref=e227]: 05 / Say hello
+          - heading "Let's connect" [level=2] [ref=e228]
+          - paragraph [ref=e229]: Have a project, an idea or just want to talk? Drop me a message.
+        - generic [ref=e230]:
+          - generic [ref=e231]:
+            - heading "Get in touch" [level=3] [ref=e232]
+            - paragraph [ref=e233]: I'm always happy to discuss new projects, collaborations or learning opportunities.
+            - generic [ref=e234]:
+              - generic [ref=e240]:
+                - generic [ref=e241]: Email
+                - link "razanoman821@gmail.com" [ref=e242] [cursor=pointer]:
+                  - /url: mailto:razanoman821@gmail.com
+              - generic [ref=e248]:
+                - generic [ref=e249]: Location
+                - text: Karachi, Pakistan
+            - link "Chat on WhatsApp" [ref=e250] [cursor=pointer]:
+              - /url: https://wa.me/923112100264
+            - paragraph [ref=e255]: Opens WhatsApp in a new tab.
+          - generic [ref=e256]:
+            - generic [ref=e257]:
+              - generic [ref=e258]:
+                - generic [ref=e259]: Your name
+                - textbox "Your name" [ref=e260]:
+                  - /placeholder: Muhammad Noman
+              - generic [ref=e262]:
+                - generic [ref=e263]: Your email
+                - textbox "Your email" [ref=e264]:
+                  - /placeholder: you@example.com
+            - generic [ref=e266]:
+              - generic [ref=e267]: Your message
+              - textbox "Your message" [ref=e268]:
+                - /placeholder: Tell me about your project...
+            - button "Send Message" [ref=e270] [cursor=pointer]
+            - status [ref=e273]
+  - contentinfo [ref=e274]:
+    - generic [ref=e275]:
+      - generic [ref=e276]:
+        - link "Muhammad Noman — back to top" [ref=e277] [cursor=pointer]:
+          - /url: "#home"
+          - generic [ref=e278]: MN
+          - generic [ref=e279]:
+            - text: Muhammad
+            - strong [ref=e280]: Noman
+        - paragraph [ref=e281]: AI Developer · Front-end Developer · Agentic AI DeveloperKarachi, Pakistan
+      - generic [ref=e282]:
+        - heading "Quick links" [level=3] [ref=e283]
+        - list [ref=e284]:
+          - listitem [ref=e285]:
+            - link "Home" [ref=e286] [cursor=pointer]:
+              - /url: "#home"
+          - listitem [ref=e287]:
+            - link "About" [ref=e288] [cursor=pointer]:
+              - /url: "#about"
+          - listitem [ref=e289]:
+            - link "Skills" [ref=e290] [cursor=pointer]:
+              - /url: "#skills"
+          - listitem [ref=e291]:
+            - link "Experience" [ref=e292] [cursor=pointer]:
+              - /url: "#experience"
+          - listitem [ref=e293]:
+            - link "Projects" [ref=e294] [cursor=pointer]:
+              - /url: "#projects"
+          - listitem [ref=e295]:
+            - link "Contact" [ref=e296] [cursor=pointer]:
+              - /url: "#contact"
+      - generic [ref=e297]:
+        - heading "Follow me" [level=3] [ref=e298]
+        - generic [ref=e299]:
+          - link "GitHub profile" [ref=e300] [cursor=pointer]:
+            - /url: https://github.com/your-username
+          - link "LinkedIn profile" [ref=e303] [cursor=pointer]:
+            - /url: https://www.linkedin.com/in/your-username
+          - link "Chat on WhatsApp" [ref=e306] [cursor=pointer]:
+            - /url: https://wa.me/923112100264
+          - link "Send an email" [ref=e309] [cursor=pointer]:
+            - /url: mailto:razanoman821@gmail.com
+    - generic [ref=e313]:
+      - paragraph [ref=e314]: © 2026 Muhammad Noman. All rights reserved.
+      - paragraph [ref=e315]: Built with HTML, CSS & JavaScript.
